@@ -1,0 +1,32 @@
+                            OLS Regression Results                            
+==============================================================================
+Dep. Variable:                      y   R-squared:                       0.214
+Model:                            OLS   Adj. R-squared:                  0.146
+Method:                 Least Squares   F-statistic:                     3.172
+Date:                Fri, 12 Dec 2025   Prob (F-statistic):            0.00823
+Time:                        01:46:49   Log-Likelihood:                -686.96
+No. Observations:                  77   AIC:                             1388.
+Df Residuals:                      70   BIC:                             1404.
+Df Model:                           6                                         
+Covariance Type:            nonrobust                                         
+==============================================================================
+                 coef    std err          t      P>|t|      [0.025      0.975]
+------------------------------------------------------------------------------
+Intercept   3.314e+04   2.15e+04      1.541      0.128   -9739.457     7.6e+04
+x2             0.0528      0.045      1.171      0.246      -0.037       0.143
+x3             0.5283      0.231      2.284      0.025       0.067       0.990
+x6           -99.2733     56.223     -1.766      0.082    -211.407      12.861
+x9           204.5635    117.837      1.736      0.087     -30.455     439.582
+x10          -81.1180    197.506     -0.411      0.683    -475.031     312.795
+x12           -0.0684      0.051     -1.341      0.184      -0.170       0.033
+==============================================================================
+Omnibus:                        1.123   Durbin-Watson:                   2.195
+Prob(Omnibus):                  0.570   Jarque-Bera (JB):                1.008
+Skew:                           0.066   Prob(JB):                        0.604
+Kurtosis:                       2.455   Cond. No.                     5.21e+06
+==============================================================================
+
+Notes:
+[1] Standard Errors assume that the covariance matrix of the errors is correctly specified.
+[2] The condition number is large, 5.21e+06. This might indicate that there are
+strong multicollinearity or other numerical problems.
